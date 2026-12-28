@@ -2,7 +2,7 @@
 
 Если в MAX прислали десяток фотографий, их можно сохранить за один раз. MaxAttach показывает снимки, которые MAX уже загрузил на компьютер. Выберите нужные фото или всю серию и укажите папку.
 
-**[Скачать для Windows x64](https://github.com/jadieify-hub/MaxAttach-Releases/releases/latest)** · [Что изменилось в 0.1.3](docs/releases/v0.1.3.md) · [Сообщить об ошибке](https://github.com/jadieify-hub/MaxAttach-Releases/issues)
+**[Скачать для Windows x64](https://github.com/jadieify-hub/MaxAttach-Releases/releases/latest)** · [Что изменилось в 0.1.4](docs/releases/v0.1.4.md) · [Сообщить об ошибке](https://github.com/jadieify-hub/MaxAttach-Releases/issues)
 
 Бесплатно только для личного некоммерческого использования.
 
@@ -10,7 +10,7 @@
 
 ## Установка
 
-Нужны Windows 10 22H2 или Windows 11 x64 и настольный MAX. Скачайте **MaxAttach_0.1.3_x64-setup.exe** из раздела [Releases](https://github.com/jadieify-hub/MaxAttach-Releases/releases) и запустите его. Права администратора обычно не нужны.
+Нужны Windows 10 22H2 или Windows 11 x64 и настольный MAX. Скачайте **MaxAttach_0.1.4_x64-setup.exe** из раздела [Releases](https://github.com/jadieify-hub/MaxAttach-Releases/releases) и запустите его. Права администратора обычно не нужны.
 
 Для работы нужен Microsoft Edge WebView2. Если его нет, во время установки понадобится интернет. Установщик MaxAttach не подписан сертификатом Authenticode, поэтому Windows может показать предупреждение. Скачивайте программу только по ссылке выше.
 
@@ -70,7 +70,7 @@ MaxAttach запоминает выбранный формат. Если в па
 
 ## Поддержать разработку
 
-При желании можно [поддержать разработку через CloudTips](https://pay.cloudtips.ru/p/53698013). Ссылка и QR-код есть и в самой программе в разделе **Справка → Поддержать разработку**.
+При желании можно [поддержать разработку через CloudTips](https://pay.cloudtips.ru/p/2f23e8c9). Ссылка и QR-код есть и в самой программе в разделе **Справка → Поддержать разработку**.
 
 ## О программе
 
